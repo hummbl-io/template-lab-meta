@@ -10,9 +10,9 @@ experiment grid. It is NOT a participant in any group. It hosts:
 - `protocol/` - experiment protocol docs
 - `specs/` - template spec library
 - `snapshots/` - workspace snapshots
-- `pruning-log.md` - what was pruned and why (operator-confirmed)
-- `growing-log.md` - what was grown and why (operator-confirmed)
-- `anomaly-log.md` - anomalies flagged, reviewed, and resolved
+- `docs/operations/pruning-log.md` - what was pruned and why (operator-confirmed)
+- `docs/operations/growing-log.md` - what was grown and why (operator-confirmed)
+- `docs/operations/anomaly-log.md` - anomalies flagged, reviewed, and resolved
 - `_receipts/krineia/primary.jsonl` - Krineia chain for the experiment grid
 
 ## Group A is separate
